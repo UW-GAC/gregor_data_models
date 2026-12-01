@@ -751,7 +751,7 @@
           "column": "table_name",
           "required": true,
           "data_type": "enumeration",
-          "enumerations": ["experiment_dna_short_read", "experiment_rna_short_read", "experiment_nanopore", "experiment_pac_bio", "experiment_atac_short_read", "experiment_optical_mapping", "experiment_iclr"],
+          "enumerations": ["experiment_dna_short_read", "experiment_rna_short_read", "experiment_nanopore", "experiment_pac_bio", "experiment_atac_short_read", "experiment_optical_mapping", "experiment_iclr", "experiment_chiatac", "experiment_olink_proteomics"],
           "examples": "experiment_dna_short_read"
         },
         {
@@ -784,7 +784,7 @@
           "column": "table_name",
           "required": true,
           "data_type": "enumeration",
-          "enumerations": ["aligned_dna_short_read", "aligned_rna_short_read", "aligned_nanopore", "aligned_pac_bio", "aligned_atac_short_read", "aligned_molecules_optical_mapping", "aligned_iclr"],
+          "enumerations": ["aligned_dna_short_read", "aligned_rna_short_read", "aligned_nanopore", "aligned_pac_bio", "aligned_atac_short_read", "aligned_molecules_optical_mapping", "aligned_iclr", "aligned_chiatac"],
           "examples": "aligned_dna_short_read"
         },
         {
